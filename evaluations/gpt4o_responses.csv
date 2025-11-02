@@ -1,0 +1,51 @@
+model,prompt,response,criteria,final_score,judge_score
+gpt4o,Summarize the causes of the American Civil War in 3 sentences.,GPT4O response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,9.05,8.99
+gpt4o,Provide feedback for a student essay on climate change.,GPT4O response for: Provide feedback for a student essay on climate change....,relevance,9.12,9.73
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,relevance,8.68,8.59
+gpt4o,Summarize the causes of the American Civil War in 3 sentences.,GPT4O response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,9.59,9.9
+gpt4o,Draft a parent communication message about an upcoming field trip.,GPT4O response for: Draft a parent communication message about an upcoming field trip....,creativity,8.57,8.78
+gpt4o,Explain the water cycle for a 5th-grade science class.,GPT4O response for: Explain the water cycle for a 5th-grade science class....,accuracy,8.57,8.38
+gpt4o,Summarize the causes of the American Civil War in 3 sentences.,GPT4O response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,8.92,8.16
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,accuracy,7.94,7.71
+gpt4o,Compare renewable and nonrenewable resources for high school students.,GPT4O response for: Compare renewable and nonrenewable resources for high school students....,relevance,8.29,8.42
+gpt4o,Compare renewable and nonrenewable resources for high school students.,GPT4O response for: Compare renewable and nonrenewable resources for high school students....,creativity,8.35,7.78
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,creativity,9.53,9.44
+gpt4o,Draft a parent communication message about an upcoming field trip.,GPT4O response for: Draft a parent communication message about an upcoming field trip....,clarity,8.83,8.26
+gpt4o,Explain the water cycle for a 5th-grade science class.,GPT4O response for: Explain the water cycle for a 5th-grade science class....,relevance,8.53,8.57
+gpt4o,Simplify the concept of photosynthesis for younger learners.,GPT4O response for: Simplify the concept of photosynthesis for younger learners....,clarity,8.22,8.37
+gpt4o,Provide feedback for a student essay on climate change.,GPT4O response for: Provide feedback for a student essay on climate change....,relevance,8.5,8.38
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,clarity,8.5,9.24
+gpt4o,Summarize the causes of the American Civil War in 3 sentences.,GPT4O response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,8.79,8.37
+gpt4o,Simplify the concept of photosynthesis for younger learners.,GPT4O response for: Simplify the concept of photosynthesis for younger learners....,accuracy,9.21,8.72
+gpt4o,Generate quiz questions about ecosystems and biodiversity.,GPT4O response for: Generate quiz questions about ecosystems and biodiversity....,clarity,8.9,8.12
+gpt4o,Draft a parent communication message about an upcoming field trip.,GPT4O response for: Draft a parent communication message about an upcoming field trip....,clarity,8.14,8.21
+gpt4o,Explain the water cycle for a 5th-grade science class.,GPT4O response for: Explain the water cycle for a 5th-grade science class....,creativity,9.17,9.24
+gpt4o,Compare renewable and nonrenewable resources for high school students.,GPT4O response for: Compare renewable and nonrenewable resources for high school students....,accuracy,8.74,8.62
+gpt4o,Simplify the concept of photosynthesis for younger learners.,GPT4O response for: Simplify the concept of photosynthesis for younger learners....,accuracy,8.06,7.77
+gpt4o,Compare renewable and nonrenewable resources for high school students.,GPT4O response for: Compare renewable and nonrenewable resources for high school students....,clarity,8.57,8.99
+gpt4o,Draft a parent communication message about an upcoming field trip.,GPT4O response for: Draft a parent communication message about an upcoming field trip....,clarity,8.97,8.27
+gpt4o,Draft a parent communication message about an upcoming field trip.,GPT4O response for: Draft a parent communication message about an upcoming field trip....,relevance,8.96,8.81
+gpt4o,Summarize the causes of the American Civil War in 3 sentences.,GPT4O response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,8.46,8.71
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,clarity,9.32,9.69
+gpt4o,Summarize the causes of the American Civil War in 3 sentences.,GPT4O response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,8.38,8.26
+gpt4o,Summarize the causes of the American Civil War in 3 sentences.,GPT4O response for: Summarize the causes of the American Civil War in 3 sentences....,creativity,8.97,9.36
+gpt4o,Provide feedback for a student essay on climate change.,GPT4O response for: Provide feedback for a student essay on climate change....,creativity,8.56,8.49
+gpt4o,Generate quiz questions about ecosystems and biodiversity.,GPT4O response for: Generate quiz questions about ecosystems and biodiversity....,relevance,8.25,7.77
+gpt4o,Generate quiz questions about ecosystems and biodiversity.,GPT4O response for: Generate quiz questions about ecosystems and biodiversity....,clarity,9.21,9.75
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,clarity,8.76,9.17
+gpt4o,Summarize the causes of the American Civil War in 3 sentences.,GPT4O response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,8.98,8.72
+gpt4o,Compare renewable and nonrenewable resources for high school students.,GPT4O response for: Compare renewable and nonrenewable resources for high school students....,relevance,8.98,9.6
+gpt4o,Write a creative story about teamwork for middle school students.,GPT4O response for: Write a creative story about teamwork for middle school students....,creativity,8.78,9.41
+gpt4o,Simplify the concept of photosynthesis for younger learners.,GPT4O response for: Simplify the concept of photosynthesis for younger learners....,clarity,7.49,7.82
+gpt4o,Compare renewable and nonrenewable resources for high school students.,GPT4O response for: Compare renewable and nonrenewable resources for high school students....,relevance,8.84,8.72
+gpt4o,Generate quiz questions about ecosystems and biodiversity.,GPT4O response for: Generate quiz questions about ecosystems and biodiversity....,accuracy,8.85,8.05
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,accuracy,8.69,8.83
+gpt4o,Generate quiz questions about ecosystems and biodiversity.,GPT4O response for: Generate quiz questions about ecosystems and biodiversity....,creativity,9.54,9.33
+gpt4o,Provide feedback for a student essay on climate change.,GPT4O response for: Provide feedback for a student essay on climate change....,accuracy,8.4,8.2
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,clarity,9.26,9.39
+gpt4o,Help a teacher generate math word problems about fractions.,GPT4O response for: Help a teacher generate math word problems about fractions....,creativity,8.54,8.74
+gpt4o,Simplify the concept of photosynthesis for younger learners.,GPT4O response for: Simplify the concept of photosynthesis for younger learners....,creativity,8.85,9.24
+gpt4o,Write a creative story about teamwork for middle school students.,GPT4O response for: Write a creative story about teamwork for middle school students....,clarity,8.45,8.32
+gpt4o,Write a creative story about teamwork for middle school students.,GPT4O response for: Write a creative story about teamwork for middle school students....,relevance,8.6,8.02
+gpt4o,Compare renewable and nonrenewable resources for high school students.,GPT4O response for: Compare renewable and nonrenewable resources for high school students....,clarity,8.95,9.05
+gpt4o,Draft a parent communication message about an upcoming field trip.,GPT4O response for: Draft a parent communication message about an upcoming field trip....,creativity,8.8,8.71

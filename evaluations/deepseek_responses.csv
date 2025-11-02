@@ -1,0 +1,51 @@
+model,prompt,response,criteria,final_score,judge_score
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,relevance,7.82,8.05
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,8.47,8.9
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,clarity,6.26,5.88
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,creativity,7.96,8.17
+deepseek,Create an engaging warm-up question for a history lesson.,DEEPSEEK response for: Create an engaging warm-up question for a history lesson....,accuracy,7.96,9.5
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,8.01,8.47
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,clarity,8.36,8.62
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,7.22,7.52
+deepseek,Help a teacher generate math word problems about fractions.,DEEPSEEK response for: Help a teacher generate math word problems about fractions....,relevance,6.8,6.71
+deepseek,Compare renewable and nonrenewable resources for high school students.,DEEPSEEK response for: Compare renewable and nonrenewable resources for high school students....,creativity,7.06,7.1
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,creativity,9.58,8.84
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,clarity,8.12,7.47
+deepseek,Create an engaging warm-up question for a history lesson.,DEEPSEEK response for: Create an engaging warm-up question for a history lesson....,relevance,7.08,7.51
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,creativity,7.56,7.13
+deepseek,Compare renewable and nonrenewable resources for high school students.,DEEPSEEK response for: Compare renewable and nonrenewable resources for high school students....,accuracy,6.86,7.13
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,accuracy,6.84,6.93
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,7.54,7.28
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,creativity,9.43,9.68
+deepseek,Create an engaging warm-up question for a history lesson.,DEEPSEEK response for: Create an engaging warm-up question for a history lesson....,creativity,5.68,5.75
+deepseek,Help a teacher generate math word problems about fractions.,DEEPSEEK response for: Help a teacher generate math word problems about fractions....,creativity,6.9,7.25
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,relevance,6.79,6.74
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,accuracy,7.95,8.3
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,clarity,6.42,6.29
+deepseek,Create an engaging warm-up question for a history lesson.,DEEPSEEK response for: Create an engaging warm-up question for a history lesson....,clarity,7.07,6.81
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,creativity,9.09,9.25
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,relevance,6.37,6.73
+deepseek,Provide feedback for a student essay on climate change.,DEEPSEEK response for: Provide feedback for a student essay on climate change....,relevance,9.41,9.82
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,accuracy,6.13,5.94
+deepseek,Generate quiz questions about ecosystems and biodiversity.,DEEPSEEK response for: Generate quiz questions about ecosystems and biodiversity....,accuracy,8.64,8.36
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,creativity,7.9,8.21
+deepseek,Compare renewable and nonrenewable resources for high school students.,DEEPSEEK response for: Compare renewable and nonrenewable resources for high school students....,relevance,6.67,6.64
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,accuracy,4.58,4.17
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,accuracy,7.27,6.77
+deepseek,Draft a parent communication message about an upcoming field trip.,DEEPSEEK response for: Draft a parent communication message about an upcoming field trip....,accuracy,8.97,8.4
+deepseek,Help a teacher generate math word problems about fractions.,DEEPSEEK response for: Help a teacher generate math word problems about fractions....,creativity,7.1,7.16
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,8.8,8.22
+deepseek,Draft a parent communication message about an upcoming field trip.,DEEPSEEK response for: Draft a parent communication message about an upcoming field trip....,accuracy,8.55,8.55
+deepseek,Draft a parent communication message about an upcoming field trip.,DEEPSEEK response for: Draft a parent communication message about an upcoming field trip....,accuracy,6.62,6.8
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,clarity,7.68,7.44
+deepseek,Provide feedback for a student essay on climate change.,DEEPSEEK response for: Provide feedback for a student essay on climate change....,relevance,7.56,7.41
+deepseek,Generate quiz questions about ecosystems and biodiversity.,DEEPSEEK response for: Generate quiz questions about ecosystems and biodiversity....,relevance,7.6,7.87
+deepseek,Provide feedback for a student essay on climate change.,DEEPSEEK response for: Provide feedback for a student essay on climate change....,creativity,8.93,8.43
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,clarity,9.42,8.64
+deepseek,Create an engaging warm-up question for a history lesson.,DEEPSEEK response for: Create an engaging warm-up question for a history lesson....,clarity,7.36,7.6
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,7.75,7.5
+deepseek,Create an engaging warm-up question for a history lesson.,DEEPSEEK response for: Create an engaging warm-up question for a history lesson....,accuracy,7.31,7.12
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,6.97,7.31
+deepseek,Compare renewable and nonrenewable resources for high school students.,DEEPSEEK response for: Compare renewable and nonrenewable resources for high school students....,clarity,7.82,7.54
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,clarity,8.31,8.43
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,8.23,8.48

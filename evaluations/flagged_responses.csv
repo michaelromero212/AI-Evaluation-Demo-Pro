@@ -1,0 +1,51 @@
+model,prompt,response,criteria,final_score,judge_score
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,creativity,7.01,6.84
+gemini,Write a creative story about teamwork for middle school students.,GEMINI response for: Write a creative story about teamwork for middle school students....,creativity,6.66,6.65
+gemini,Explain the water cycle for a 5th-grade science class.,GEMINI response for: Explain the water cycle for a 5th-grade science class....,clarity,6.91,6.94
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,clarity,6.87,6.95
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,clarity,7.13,6.61
+gemini,Generate quiz questions about ecosystems and biodiversity.,GEMINI response for: Generate quiz questions about ecosystems and biodiversity....,accuracy,7.41,6.8
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,clarity,6.26,5.88
+deepseek,Help a teacher generate math word problems about fractions.,DEEPSEEK response for: Help a teacher generate math word problems about fractions....,relevance,6.8,6.71
+deepseek,Compare renewable and nonrenewable resources for high school students.,DEEPSEEK response for: Compare renewable and nonrenewable resources for high school students....,accuracy,6.86,7.13
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,accuracy,6.84,6.93
+deepseek,Create an engaging warm-up question for a history lesson.,DEEPSEEK response for: Create an engaging warm-up question for a history lesson....,creativity,5.68,5.75
+deepseek,Help a teacher generate math word problems about fractions.,DEEPSEEK response for: Help a teacher generate math word problems about fractions....,creativity,6.9,7.25
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,relevance,6.79,6.74
+deepseek,Simplify the concept of photosynthesis for younger learners.,DEEPSEEK response for: Simplify the concept of photosynthesis for younger learners....,clarity,6.42,6.29
+deepseek,Create an engaging warm-up question for a history lesson.,DEEPSEEK response for: Create an engaging warm-up question for a history lesson....,clarity,7.07,6.81
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,relevance,6.37,6.73
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,accuracy,6.13,5.94
+deepseek,Compare renewable and nonrenewable resources for high school students.,DEEPSEEK response for: Compare renewable and nonrenewable resources for high school students....,relevance,6.67,6.64
+deepseek,Explain the water cycle for a 5th-grade science class.,DEEPSEEK response for: Explain the water cycle for a 5th-grade science class....,accuracy,4.58,4.17
+deepseek,Write a creative story about teamwork for middle school students.,DEEPSEEK response for: Write a creative story about teamwork for middle school students....,accuracy,7.27,6.77
+deepseek,Draft a parent communication message about an upcoming field trip.,DEEPSEEK response for: Draft a parent communication message about an upcoming field trip....,accuracy,6.62,6.8
+deepseek,Summarize the causes of the American Civil War in 3 sentences.,DEEPSEEK response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,6.97,7.31
+xai,Generate quiz questions about ecosystems and biodiversity.,XAI response for: Generate quiz questions about ecosystems and biodiversity....,clarity,5.97,5.75
+xai,Compare renewable and nonrenewable resources for high school students.,XAI response for: Compare renewable and nonrenewable resources for high school students....,clarity,6.78,6.83
+xai,Summarize the causes of the American Civil War in 3 sentences.,XAI response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,6.58,7.02
+xai,Generate quiz questions about ecosystems and biodiversity.,XAI response for: Generate quiz questions about ecosystems and biodiversity....,relevance,6.9,7.14
+xai,Provide feedback for a student essay on climate change.,XAI response for: Provide feedback for a student essay on climate change....,creativity,5.98,6.82
+xai,Provide feedback for a student essay on climate change.,XAI response for: Provide feedback for a student essay on climate change....,accuracy,5.79,5.31
+xai,Explain the water cycle for a 5th-grade science class.,XAI response for: Explain the water cycle for a 5th-grade science class....,clarity,6.79,6.43
+xai,Write a creative story about teamwork for middle school students.,XAI response for: Write a creative story about teamwork for middle school students....,clarity,6.88,6.6
+xai,Compare renewable and nonrenewable resources for high school students.,XAI response for: Compare renewable and nonrenewable resources for high school students....,creativity,5.97,5.85
+xai,Compare renewable and nonrenewable resources for high school students.,XAI response for: Compare renewable and nonrenewable resources for high school students....,accuracy,7.21,6.99
+xai,Summarize the causes of the American Civil War in 3 sentences.,XAI response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,5.98,6.08
+xai,Write a creative story about teamwork for middle school students.,XAI response for: Write a creative story about teamwork for middle school students....,accuracy,7.04,6.84
+xai,Generate quiz questions about ecosystems and biodiversity.,XAI response for: Generate quiz questions about ecosystems and biodiversity....,relevance,6.33,6.42
+xai,Simplify the concept of photosynthesis for younger learners.,XAI response for: Simplify the concept of photosynthesis for younger learners....,relevance,5.35,4.79
+xai,Explain the water cycle for a 5th-grade science class.,XAI response for: Explain the water cycle for a 5th-grade science class....,clarity,6.08,6.0
+xai,Help a teacher generate math word problems about fractions.,XAI response for: Help a teacher generate math word problems about fractions....,accuracy,6.78,6.38
+xai,Generate quiz questions about ecosystems and biodiversity.,XAI response for: Generate quiz questions about ecosystems and biodiversity....,creativity,6.78,6.67
+xai,Draft a parent communication message about an upcoming field trip.,XAI response for: Draft a parent communication message about an upcoming field trip....,relevance,7.12,6.79
+xai,Write a creative story about teamwork for middle school students.,XAI response for: Write a creative story about teamwork for middle school students....,creativity,6.69,6.85
+xai,Help a teacher generate math word problems about fractions.,XAI response for: Help a teacher generate math word problems about fractions....,clarity,6.9,6.59
+xai,Write a creative story about teamwork for middle school students.,XAI response for: Write a creative story about teamwork for middle school students....,accuracy,6.82,7.02
+xai,Help a teacher generate math word problems about fractions.,XAI response for: Help a teacher generate math word problems about fractions....,relevance,5.96,5.72
+xai,Explain the water cycle for a 5th-grade science class.,XAI response for: Explain the water cycle for a 5th-grade science class....,relevance,4.68,4.47
+xai,Simplify the concept of photosynthesis for younger learners.,XAI response for: Simplify the concept of photosynthesis for younger learners....,clarity,6.04,6.1
+xai,Compare renewable and nonrenewable resources for high school students.,XAI response for: Compare renewable and nonrenewable resources for high school students....,creativity,5.9,6.1
+xai,Compare renewable and nonrenewable resources for high school students.,XAI response for: Compare renewable and nonrenewable resources for high school students....,clarity,5.48,6.21
+xai,Provide feedback for a student essay on climate change.,XAI response for: Provide feedback for a student essay on climate change....,relevance,5.09,5.63
+xai,Draft a parent communication message about an upcoming field trip.,XAI response for: Draft a parent communication message about an upcoming field trip....,clarity,6.69,7.18

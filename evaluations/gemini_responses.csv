@@ -1,0 +1,51 @@
+model,prompt,response,criteria,final_score,judge_score
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,creativity,7.01,6.84
+gemini,Generate quiz questions about ecosystems and biodiversity.,GEMINI response for: Generate quiz questions about ecosystems and biodiversity....,relevance,7.76,7.44
+gemini,Write a creative story about teamwork for middle school students.,GEMINI response for: Write a creative story about teamwork for middle school students....,creativity,7.89,8.05
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,9.32,9.39
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,8.18,8.15
+gemini,Write a creative story about teamwork for middle school students.,GEMINI response for: Write a creative story about teamwork for middle school students....,creativity,6.66,6.65
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,accuracy,8.04,9.03
+gemini,Simplify the concept of photosynthesis for younger learners.,GEMINI response for: Simplify the concept of photosynthesis for younger learners....,creativity,7.87,7.99
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,creativity,7.98,7.51
+gemini,Compare renewable and nonrenewable resources for high school students.,GEMINI response for: Compare renewable and nonrenewable resources for high school students....,clarity,8.8,9.1
+gemini,Compare renewable and nonrenewable resources for high school students.,GEMINI response for: Compare renewable and nonrenewable resources for high school students....,accuracy,8.55,8.19
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,clarity,8.98,8.42
+gemini,Generate quiz questions about ecosystems and biodiversity.,GEMINI response for: Generate quiz questions about ecosystems and biodiversity....,accuracy,8.41,9.29
+gemini,Provide feedback for a student essay on climate change.,GEMINI response for: Provide feedback for a student essay on climate change....,creativity,7.31,7.08
+gemini,Write a creative story about teamwork for middle school students.,GEMINI response for: Write a creative story about teamwork for middle school students....,creativity,8.07,7.87
+gemini,Explain the water cycle for a 5th-grade science class.,GEMINI response for: Explain the water cycle for a 5th-grade science class....,clarity,6.91,6.94
+gemini,Compare renewable and nonrenewable resources for high school students.,GEMINI response for: Compare renewable and nonrenewable resources for high school students....,relevance,7.26,7.45
+gemini,Compare renewable and nonrenewable resources for high school students.,GEMINI response for: Compare renewable and nonrenewable resources for high school students....,accuracy,7.36,7.98
+gemini,Provide feedback for a student essay on climate change.,GEMINI response for: Provide feedback for a student essay on climate change....,relevance,7.45,7.32
+gemini,Write a creative story about teamwork for middle school students.,GEMINI response for: Write a creative story about teamwork for middle school students....,clarity,8.57,8.08
+gemini,Write a creative story about teamwork for middle school students.,GEMINI response for: Write a creative story about teamwork for middle school students....,accuracy,8.16,8.68
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,clarity,6.87,6.95
+gemini,Create an engaging warm-up question for a history lesson.,GEMINI response for: Create an engaging warm-up question for a history lesson....,accuracy,8.18,8.49
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,clarity,7.13,6.61
+gemini,Provide feedback for a student essay on climate change.,GEMINI response for: Provide feedback for a student essay on climate change....,relevance,8.37,8.48
+gemini,Explain the water cycle for a 5th-grade science class.,GEMINI response for: Explain the water cycle for a 5th-grade science class....,relevance,8.18,8.31
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,accuracy,7.52,7.62
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,creativity,8.21,7.92
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,9.31,9.5
+gemini,Write a creative story about teamwork for middle school students.,GEMINI response for: Write a creative story about teamwork for middle school students....,creativity,7.17,7.43
+gemini,Compare renewable and nonrenewable resources for high school students.,GEMINI response for: Compare renewable and nonrenewable resources for high school students....,relevance,7.32,7.63
+gemini,Provide feedback for a student essay on climate change.,GEMINI response for: Provide feedback for a student essay on climate change....,creativity,8.81,8.48
+gemini,Help a teacher generate math word problems about fractions.,GEMINI response for: Help a teacher generate math word problems about fractions....,relevance,8.67,8.84
+gemini,Provide feedback for a student essay on climate change.,GEMINI response for: Provide feedback for a student essay on climate change....,creativity,8.58,9.33
+gemini,Generate quiz questions about ecosystems and biodiversity.,GEMINI response for: Generate quiz questions about ecosystems and biodiversity....,creativity,7.83,7.53
+gemini,Compare renewable and nonrenewable resources for high school students.,GEMINI response for: Compare renewable and nonrenewable resources for high school students....,creativity,7.38,7.05
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,relevance,7.95,8.08
+gemini,Help a teacher generate math word problems about fractions.,GEMINI response for: Help a teacher generate math word problems about fractions....,accuracy,8.19,8.52
+gemini,Generate quiz questions about ecosystems and biodiversity.,GEMINI response for: Generate quiz questions about ecosystems and biodiversity....,accuracy,8.01,8.59
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,relevance,7.81,8.9
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,relevance,8.44,8.1
+gemini,Explain the water cycle for a 5th-grade science class.,GEMINI response for: Explain the water cycle for a 5th-grade science class....,accuracy,7.25,7.44
+gemini,Explain the water cycle for a 5th-grade science class.,GEMINI response for: Explain the water cycle for a 5th-grade science class....,relevance,7.84,8.13
+gemini,Summarize the causes of the American Civil War in 3 sentences.,GEMINI response for: Summarize the causes of the American Civil War in 3 sentences....,accuracy,8.33,8.3
+gemini,Generate quiz questions about ecosystems and biodiversity.,GEMINI response for: Generate quiz questions about ecosystems and biodiversity....,accuracy,7.41,6.8
+gemini,Compare renewable and nonrenewable resources for high school students.,GEMINI response for: Compare renewable and nonrenewable resources for high school students....,relevance,7.69,8.03
+gemini,Provide feedback for a student essay on climate change.,GEMINI response for: Provide feedback for a student essay on climate change....,creativity,8.15,7.65
+gemini,Help a teacher generate math word problems about fractions.,GEMINI response for: Help a teacher generate math word problems about fractions....,relevance,8.12,8.28
+gemini,Draft a parent communication message about an upcoming field trip.,GEMINI response for: Draft a parent communication message about an upcoming field trip....,creativity,7.38,7.44
+gemini,Help a teacher generate math word problems about fractions.,GEMINI response for: Help a teacher generate math word problems about fractions....,creativity,8.04,7.58
